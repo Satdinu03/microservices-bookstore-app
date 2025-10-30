@@ -1,0 +1,2 @@
+// This file was removed as Book entity should not exist in Order Management
+// Order Management should use Feign clients to communicate with Book Management service

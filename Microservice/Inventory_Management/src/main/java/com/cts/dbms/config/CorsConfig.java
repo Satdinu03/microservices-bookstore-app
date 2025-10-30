@@ -1,0 +1,1 @@
+// CORS is handled by API Gateway - removed to prevent duplicate headers
